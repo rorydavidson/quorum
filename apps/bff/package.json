@@ -25,7 +25,7 @@
     "helmet": "^8.1.0",
     "ioredis": "^5.11.1",
     "knex": "^3.1.0",
-    "multer": "^2.4.0",
+    "multer": "^2.5.0",
     "node-ical": "^0.25.4",
     "nodemailer": "^10.0.16",
     "openid-client": "^5.7.1",
