@@ -25,7 +25,7 @@ COPY apps/web ./apps/web
 # Build types first (web depends on @snomed/types)
 RUN pnpm --filter @snomed/types build
 
-# Build Next.js (produces .next/standalone via output: 'standalone' in next.config.ts)
+# Build Next.js (produces .next/standalone via output: 'standalone' in next.config.mjs)
 # BFF_URL must be set at build time because Next.js middleware (Edge Runtime)
 # inlines process.env values during compilation — they are NOT read at runtime.
 # Inside the Docker network, the web container reaches BFF via its service name.

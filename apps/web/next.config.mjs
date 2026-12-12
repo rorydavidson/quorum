@@ -1,10 +1,10 @@
 import path from "path";
 import { fileURLToPath } from "url";
-import type { NextConfig } from "next";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const nextConfig: NextConfig = {
+/** @type {import("next").NextConfig} */
+const nextConfig = {
   // Standalone output for production deployment (systemd / Docker).
   // Has no effect on `next dev` — local development is unchanged.
   output: "standalone",
