@@ -6,7 +6,7 @@ export function zodError(res: Response, err: z.ZodError): void {
   res.status(400).json({
     error: "Validation failed",
     code: "INVALID_PAYLOAD",
-    details: err.errors.map((e) => ({
+    details: err.issues.map((e) => ({
       path: e.path.join("."),
       message: e.message,
     })),
